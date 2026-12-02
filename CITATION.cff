@@ -2,18 +2,20 @@ cff-version: 1.2.0
 message: "Se usar estes instrumentos, cite-os conforme os metadados abaixo."
 title: "Instrumentos de pesquisa: Resolução de Problemas e Matemática Financeira no Ensino Médio"
 type: dataset
-version: 1.0.0
+version: "1.0"
+doi: 10.5281/zenodo.24736300
 date-released: 2026-12-01
 license: CC-BY-4.0
+url: "https://doi.org/10.5281/zenodo.24736300"
 authors:
-  - family-names: Gomes
-    given-names: Roseli Lopes de Almeida
-    affiliation: "PROFMAT, Universidade Estadual do Norte Fluminense Darcy Ribeiro"
-    orcid: "https://orcid.org/0009-0005-9240-3329"
   - family-names: Baygorrea
     given-names: Nancy
     affiliation: "PROFMAT, Universidade Estadual do Norte Fluminense Darcy Ribeiro"
     orcid: "https://orcid.org/0000-0003-3554-4131"
+  - family-names: Gomes
+    given-names: Roseli Lopes de Almeida
+    affiliation: "PROFMAT, Universidade Estadual do Norte Fluminense Darcy Ribeiro"
+    orcid: "https://orcid.org/0009-0005-9240-3329"
 keywords:
   - Resolução de Problemas
   - Matemática Financeira
