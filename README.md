@@ -121,7 +121,9 @@ Os instrumentos identificam os estudantes apenas por códigos (por exemplo, E001
 
 ## Como citar
 
-> BAYGORREA, N. *Instrumentos de pesquisa: Resolução de Problemas e Matemática Financeira no Ensino Médio*. Campos dos Goytacazes: PROFMAT/UENF, 2026. Disponível em: <URL do repositório>.
+[![DOI](https://zenodo.org)](https://doi.org/10.5281/zenodo.24736300)
+
+> BAYGORREA, N.; GOMES, R. L. A. *Instrumentos de pesquisa: Resolução de Problemas e Matemática Financeira no Ensino Médio*. Versão v1.0. Campos dos Goytacazes: PROFMAT/UENF, 2026. DOI: 10.5281/zenodo.24736300. Disponível em: https://doi.org/10.5281/zenodo.24736300.
 
 Os metadados de citação estão em [`CITATION.cff`](CITATION.cff).
 
