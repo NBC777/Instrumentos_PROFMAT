@@ -54,7 +54,7 @@ Dois testes de sete questões objetivas, com cinco alternativas, aplicados no in
 
 O arquivo também registra três problemas encontrados na aplicação original (uma alternativa impressa com valor errado, uma divergência de gabarito e um distrator ambíguo) e explica por que os dois testes não devem ser tratados como equivalentes.
 
-📄 [`pre_e_pos_teste.md`](instrumentos/1_pre_e_pos_teste/pre_e_pos_teste.md)
+ [`pre_e_pos_teste.md`](instrumentos/1_pre_e_pos_teste/pre_e_pos_teste.md)
 
 ### 2. Teste de retenção
 
@@ -62,7 +62,7 @@ Seis questões objetivas com espaço obrigatório para os cálculos, aplicadas a
 
 A folha do estudante traz, nas questões que vêm do livro, a indicação de qual questão inserir. O arquivo de apoio contém o gabarito, o erro associado a cada distrator e a orientação de análise dos itens-âncora (teste exato de McNemar com correção de Holm).
 
-📄 [`teste_de_retencao.docx`](instrumentos/2_teste_de_retencao/teste_de_retencao.docx) · [`.pdf`](instrumentos/2_teste_de_retencao/teste_de_retencao.pdf) · [`gabarito_e_itens_ancora.md`](instrumentos/2_teste_de_retencao/gabarito_e_itens_ancora.md)
+ [`teste_de_retencao.docx`](instrumentos/2_teste_de_retencao/teste_de_retencao.docx) · [`.pdf`](instrumentos/2_teste_de_retencao/teste_de_retencao.pdf) · [`gabarito_e_itens_ancora.md`](instrumentos/2_teste_de_retencao/gabarito_e_itens_ancora.md)
 
 ### 3. Tarefa de transferência: "Problemas da nossa região"
 
@@ -70,7 +70,7 @@ Dois problemas abertos ambientados na economia local. No primeiro, um produtor d
 
 O arquivo de apoio traz as respostas de todos os itens, uma pontuação de 0 a 2 por item, regras de correção e a classificação simplificada usada no estudo.
 
-📄 [`tarefa_de_transferencia.docx`](instrumentos/3_tarefa_de_transferencia/tarefa_de_transferencia.docx) · [`.pdf`](instrumentos/3_tarefa_de_transferencia/tarefa_de_transferencia.pdf) · [`gabarito_e_criterios.md`](instrumentos/3_tarefa_de_transferencia/gabarito_e_criterios.md)
+ [`tarefa_de_transferencia.docx`](instrumentos/3_tarefa_de_transferencia/tarefa_de_transferencia.docx) · [`.pdf`](instrumentos/3_tarefa_de_transferencia/tarefa_de_transferencia.pdf) · [`gabarito_e_criterios.md`](instrumentos/3_tarefa_de_transferencia/gabarito_e_criterios.md)
 
 ### 4. Questionário
 
@@ -84,19 +84,19 @@ O livro de códigos descreve cada item, as escalas, o plano de análise e os cui
 
 Roteiro para entrevistas individuais de 15 a 20 minutos, gravadas apenas em áudio e com autorização. O estudante resolve em voz alta um problema de promoção do tipo "leve 3, pague 2", em que um erro típico (responder 50% em vez de 33,3%) revela como ele interpreta a base do percentual. Em seguida, responde a sete perguntas sobre como começou, como verificou a resposta, o que mudou no seu modo de resolver problemas e como usa celular e inteligência artificial. O roteiro define o que a entrevistadora pode e não pode dizer durante a resolução e inclui uma ficha de registro.
 
-📄 [`roteiro_entrevista.docx`](instrumentos/5_entrevista/roteiro_entrevista.docx) · [`.pdf`](instrumentos/5_entrevista/roteiro_entrevista.pdf)
+ [`roteiro_entrevista.docx`](instrumentos/5_entrevista/roteiro_entrevista.docx) · [`.pdf`](instrumentos/5_entrevista/roteiro_entrevista.pdf)
 
 ### 6. Diário de campo
 
 Ficha preenchida pela professora no mesmo dia de cada encontro, uma por turma. Registra presença, tentativas de uso de celular ou de inteligência artificial, pedidos de fórmula antes de tentar resolver, estudantes que não começaram após dez minutos, estratégias que surgiram, falas marcantes e imprevistos. O último campo, de reflexão, separa a interpretação da professora dos fatos observados.
 
-📄 [`ficha_diario_de_campo.docx`](instrumentos/6_diario_de_campo/ficha_diario_de_campo.docx) · [`.pdf`](instrumentos/6_diario_de_campo/ficha_diario_de_campo.pdf)
+ [`ficha_diario_de_campo.docx`](instrumentos/6_diario_de_campo/ficha_diario_de_campo.docx) · [`.pdf`](instrumentos/6_diario_de_campo/ficha_diario_de_campo.pdf)
 
 ### 7. Rubrica de análise das resoluções
 
 Rubrica para codificar o processo registrado nas resoluções escritas, organizada pelas etapas de Polya: registro, compreensão, plano, execução e verificação, cada uma de 0 a 2, além da estratégia predominante (fórmula, estratégia própria, mista ou não identificável). Inclui regras de decisão, procedimento de concordância entre duas avaliadoras com kappa de Cohen e exemplos comentados. Foi elaborada para a análise qualitativa das tarefas abertas e das entrevistas.
 
-📄 [`rubrica_de_polya.md`](instrumentos/7_rubrica_de_polya/rubrica_de_polya.md)
+ [`rubrica_de_polya.md`](instrumentos/7_rubrica_de_polya/rubrica_de_polya.md)
 
 ## Como adaptar
 
@@ -121,7 +121,7 @@ Os instrumentos identificam os estudantes apenas por códigos (por exemplo, E001
 
 ## Como citar
 
-> GOMES, R. L. A.; BAYGORREA, N. *Instrumentos de pesquisa: Resolução de Problemas e Matemática Financeira no Ensino Médio*. Campos dos Goytacazes: PROFMAT/UENF, 2026. Disponível em: <URL do repositório>.
+> BAYGORREA, N. *Instrumentos de pesquisa: Resolução de Problemas e Matemática Financeira no Ensino Médio*. Campos dos Goytacazes: PROFMAT/UENF, 2026. Disponível em: <URL do repositório>.
 
 Os metadados de citação estão em [`CITATION.cff`](CITATION.cff).
 
